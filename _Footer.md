@@ -1,4 +1,4 @@
 ## During this week we made this changes: 
-### * 1. During the past week, our project underwent several changes. Firstly, we formed a diverse group of six individuals, carefully selected based on their communication skills, working style, mindset, and unique personalities. 
-### * 1. Secondly, we familiarized ourselves with Git and GitHub, gaining knowledge of fundamental commands such as 'add', 'push', and 'pull'.
-### * 1. Following this, we spent several days conducting research, which culminated in a productive meeting on Saturday where each member shared their ideas. As a result, we established a clear plan of action for commencing the project.
+* ### * 1. During the past week, our project underwent several changes. Firstly, we formed a diverse group of six individuals, carefully selected based on their communication skills, working style, mindset, and unique personalities. 
+* ### * 1. Secondly, we familiarized ourselves with Git and GitHub, gaining knowledge of fundamental commands such as 'add', 'push', and 'pull'.
+* ### * 1. Following this, we spent several days conducting research, which culminated in a productive meeting on Saturday where each member shared their ideas. As a result, we established a clear plan of action for commencing the project.
