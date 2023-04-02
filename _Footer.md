@@ -1,4 +1,4 @@
-## During this week we made this changes: 
+## During this week we made these changes: 
 * ### To begin with, we recognized the importance of building a strong team that would work well together and complement each other's skill sets. With this in mind, we carefully created a group who possessed excellent communication skills, a positive working vibe, and a diverse range of personalities and characteristics. This ensured that we would have a well-rounded team that could tackle any challenge that came our way.
 
 * ### Once our team was in place, we focused on getting up to speed with Git and GitHub, two essential tools for collaborative software development. We learned about fundamental commands like 'add', 'push', and 'pull', which allowed us to work together seamlessly and efficiently. We also established a clear protocol for how we would use these tools and ensure that everyone on the team was on the same page.
