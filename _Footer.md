@@ -1,4 +1,10 @@
 ## During this week we made this changes: 
-* ###  During the past week, our project underwent several changes. Firstly, we formed a diverse group of six individuals, carefully selected based on their communication skills, working style, mindset, and unique personalities. 
-* ###  Secondly, we familiarized ourselves with Git and GitHub, gaining knowledge of fundamental commands such as 'add', 'push', and 'pull'.
-* ### Following this, we spent several days conducting research, which culminated in a productive meeting on Saturday where each member shared their ideas. As a result, we established a clear plan of action for commencing the project.
+* ### To begin with, we recognized the importance of building a strong team that would work well together and complement each other's skill sets. With this in mind, we carefully selected six individuals who possessed excellent communication skills, a positive working vibe, and a diverse range of personalities and characteristics. This ensured that we would have a well-rounded team that could tackle any challenge that came our way.
+
+* ### Once our team was in place, we focused on getting up to speed with Git and GitHub, two essential tools for collaborative software development. We learned about fundamental commands like 'add', 'push', and 'pull', which allowed us to work together seamlessly and efficiently. We also established a clear protocol for how we would use these tools and ensure that everyone on the team was on the same page.
+
+* ### With these foundations in place, we spent several days conducting extensive research into our project. This involved analyzing data, studying case studies, and brainstorming ideas. We wanted to ensure that we had a deep understanding of the problem we were trying to solve and a comprehensive plan for how we would address it.
+
+* ### Finally, we came together for a productive meeting on Saturday where each member shared their ideas and insights. We discussed the various options that were available to us and evaluated the pros and cons of each. Through this process, we were able to establish a clear plan of action for commencing the project.
+
+* ### Overall, the past week has been a busy and productive one for our project. We have formed a strong team, learned essential tools, conducted extensive research, and established a clear plan of action. With these foundations in place, we are excited to move forward with the project and see where it takes us.
