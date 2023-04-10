@@ -1,4 +1,5 @@
 Week_3
+
 This week my task was to create general profiles for each of the users our food delivery system will have. 
 I did my research on what these profiles should contain and wrote them down.
 Since our FDS has 4 main users, these being : the customer, restaurants, delivery person and administrator, each of these users profiles should contain different characteristics.
