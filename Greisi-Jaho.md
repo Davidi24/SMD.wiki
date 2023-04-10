@@ -1,0 +1,3 @@
+Week_3
+
+This week I had a task to complete the constraints section for the documentation. I researched and summarized the constraints for our Software which consist of time, budget, technology, scope, integration, quality, and user experience. I wrote one paragraph for each one of those themes and completed my task on time. I was part of the online meeting on Monday at 8:30 pm, where we discussed our tasks and made some changes to them.
