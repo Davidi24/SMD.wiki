@@ -1,0 +1,2 @@
+this week, our leader gave us some tasks about completing the needed diagrams. My and David's task was to build a "Use Case Diagram" for the customer and restaurant. Customer use case which was quite long depending on its functionalities and requirements. We collected all the requirements and fixed them by using include and extend and aligning them with each other. The other task was to build a state diagram for the delivery personnel. We faced some difficulties but we ended up creating a state diagram with completed states, actions, and events. 
+
