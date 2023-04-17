@@ -1,3 +1,21 @@
+**WEEK_4**
+My job was to create the Order Processing State Diagram, which involved identifying the different states involved in processing an order, such as Order Received, Order Validated, Payment Confirmed, Food Preparation, and Order Ready.
+
+After defining the states, I then identified the events that would trigger transitions between them, including Order Placed, Payment Received, Food Preparation Started, and Food Preparation Completed.
+
+Finally, I added actions to each state, such as Validate Order, Confirm Payment, Start Food Preparation, and Mark Order as Ready, which represented the specific steps that would be taken during each stage of order processing.
+
+Overall, the Order Processing State Diagram provides a clear and concise overview of the entire order processing workflow, from the time an order is received until it is ready for delivery, helping to ensure that the process is efficient and streamlined.
+
+
+
+
+
+
+
+
+
+
 **WEEK_3**
 
  In this document, I have provided a detailed description of a food delivery system project that aims to provide a convenient and efficient way for users to order food and for restaurants to manage their orders and delivery settings. The project is targeted towards individuals who prefer to order food online rather than physically visiting restaurants, as well as restaurant owners and managers who want to provide a high-quality service to their customers.
