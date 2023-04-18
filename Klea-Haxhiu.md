@@ -1,4 +1,4 @@
-### Week 3 -> Context of the product
+### Week_3 -> Context of the product
 This week I had to work on the context of the product.
 I gave a clear and concise description of the product purpose, features, and target users.
 We consider this software to be independent system and gave an overview of our unique features.
