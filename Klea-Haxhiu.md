@@ -7,5 +7,5 @@ In these paragraphs stakeholders, such as investors, customers, and partners can
 
 ### Week4->Diagrams and Functionalities
 This week I worked on the functionalities and some diagrams ,accordingly how we decided to set the work.
-I worked on the use case and activity diagram of the delivery personnel. The diagrams are clear and easy to understand. Overall they are well-organized.
+I worked on the use case and activity diagram of the delivery personnel. The diagrams are clear, easy to understand and well-organized.
 
