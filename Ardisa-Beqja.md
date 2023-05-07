@@ -30,11 +30,15 @@ Overall, the Order Processing State Diagram provides a clear and concise overvie
 
 * I have created a Payment State Diagram that focuses on the payment process for an order. The diagram consists of four states: Payment Initiated, Payment Processed, Payment Failed, and Payment Confirmed. Each state represents a specific stage in the payment process.
 
-To transition between these states, I have defined four events: Payment Initiated, Payment Processed, Payment Failed, and Payment Confirmed. These events serve as triggers for the system to move from one state to another.
+           To transition between these states, I have defined four events: Payment Initiated, Payment Processed, Payment Failed, and Payment 
+           Confirmed. These events serve as triggers for the system to move from one state to another.
 
-Additionally, I have identified two actions associated with the diagram. The first action is "Process Payment," which represents the actual processing of the payment. The second action is "Notify Customer of Payment Status," which involves informing the customer about the outcome of the payment, whether it was successful or not.
+           Additionally, I have identified two actions associated with the diagram. The first action is "Process Payment," which represents the 
+           actual processing of the payment. The second action is "Notify Customer of Payment Status," which involves informing the customer 
+           about the outcome of the payment, whether it was successful or not.
 
-Overall, this Payment State Diagram provides a clear visual representation of the payment process, outlining the various states, events, and actions involved.
+           Overall, this Payment State Diagram provides a clear visual representation of the payment process, outlining the various states, 
+           events, and actions involved.
 
 * I have also created five activity diagrams, each representing a different set of activities. Here's a brief description of each activity diagram:
 
