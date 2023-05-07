@@ -44,5 +44,3 @@ Overall, the Order Processing State Diagram provides a clear and concise overvie
 
 These activity diagrams provide a visual representation of the respective processes, allowing for better understanding and analysis of the activities involved in each scenario.
 
-
-week_1 & week_2:↓ 
