@@ -18,3 +18,16 @@ This week my tasks were to complete the functional requirements table of the sys
 After doing this we had to create Use Case, State and Activity diagrams.
 My task was to create the Use Case diagram for the administrator.
 After collecting all the information about the admin's job in our app, I created the diagram and included all of his actions in it.
+
+
+### Week 5 -> Activity & State Diagrams
+
+For this week our tasks were to create activity and state diagrams. We continued to work in groups of two. I was assigned in a group with Ardisa since previous weeks, and our tasks were to create 1 state diagram and 10 activity diagrams. 
+We divided the work so each of us would do 5 activity diagrams and finished the work faster.
+In our group communication is very important so we helped each other and did an excellent job.
+I made the activity diagrams that correspond to : 
+1.Order History
+2.Multiple Language Support
+3.Personalized Recommendations
+4.Gift Meals
+5.Collaboration in Business
