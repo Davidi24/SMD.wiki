@@ -4,4 +4,8 @@ This week I had a task to complete the constraints section for the documentation
 
 ### Week 4 -> Use Case & State Diagrams
 
-This week, our leader gave us some tasks about completing the needed diagrams. My and David's task was to build a "Use Case Diagram" for the customer and restaurant. Customer use case which was quite long depending on its functionalities and requirements. We collected all the requirements and fixed them by using include and extend and aligning them with each other. The other task was to build a state diagram for the delivery personnel. We faced some difficulties but we ended up creating a state diagram with completed states, actions, and events. 
+This week, our leader gave us tasks about completing the needed diagrams. My job and David's was to build a "Use Case Diagram" for the customer and restaurant. Customer use case which was quite long depending on its functionalities and requirements. We collected all the requirements and fixed them by using include and extend and aligning them with each other. The other task was to build a state diagram for the delivery personnel. We faced some difficulties but created a state diagram with completed states, actions, and events. 
+
+### Week 5 -> Activity & State Diagrams
+
+This week my task was to build five activity diagrams consisting in applying for the lucky bill, group orders and splitting the bill, integration of the system with smart devices, restaurant management, and automatic order assignment. These activity diagrams had a few steps to be completed, and some of them needed to be part of two systems at the same time. Another task was to create a state diagram of the notification system from the moment of getting the order and delivering it to the client. This job was made by me and David, and we thought about splitting it in two so it can be cleaner and more understandable for the users.
