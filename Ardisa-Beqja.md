@@ -42,11 +42,11 @@ Overall, this Payment State Diagram provides a clear visual representation of th
 
 2. Secondly, the second activity diagram depicts the order processing workflow. It outlines the series of actions required to process an order, starting from receiving the order request, checking product availability, updating inventory, packaging the items, and finally shipping them.
 
-3.Thirdly, the third activity diagram represents the payment gateway integration. It shows the steps involved in integrating a payment gateway into the system, including establishing a connection, validating payment details, processing the payment, and generating a payment confirmation.
+3. Thirdly, the third activity diagram represents the payment gateway integration. It shows the steps involved in integrating a payment gateway into the system, including establishing a connection, validating payment details, processing the payment, and generating a payment confirmation.
 
-4.Fourthly, the fourth activity diagram focuses on the customer support process. It outlines the steps followed when a customer submits a support request, including logging the request, assigning it to a support agent, investigating the issue, providing a resolution, and updating the ticket status.
+4. Fourthly, the fourth activity diagram focuses on the customer support process. It outlines the steps followed when a customer submits a support request, including logging the request, assigning it to a support agent, investigating the issue, providing a resolution, and updating the ticket status.
 
-5.Lastly, the fifth activity diagram illustrates the product return process. It depicts the sequence of activities involved in handling product returns, starting from receiving the return request, verifying the eligibility, issuing a return authorization, processing the return shipment, and initiating the refund.
+5. Lastly, the fifth activity diagram illustrates the product return process. It depicts the sequence of activities involved in handling product returns, starting from receiving the return request, verifying the eligibility, issuing a return authorization, processing the return shipment, and initiating the refund.
 
 These activity diagrams provide a visual representation of the respective processes, allowing for better understanding and analysis of the activities involved in each scenario.
 
