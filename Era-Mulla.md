@@ -31,3 +31,8 @@ I made the activity diagrams that correspond to :
 3.Personalized Recommendations
 4.Gift Meals
 5.Collaboration in Business
+
+
+### Week 6 -> Functionality Requirements
+
+For this week we continued to be divided in groups of two and work on functionality requirements. We had done this on previous weeks, but this week we reviewed and made some changes to make our project better. 
