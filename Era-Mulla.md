@@ -35,4 +35,11 @@ I made the activity diagrams that correspond to :
 
 ### Week 6 -> Functionality Requirements
 
-For this week we continued to be divided in groups of two and work on functionality requirements. We had done this on previous weeks, but this week we reviewed and made some changes to make our project better. 
+For this week we continued to be divided in groups of two and work on functionality requirements. We had done this on previous weeks, but this week we reviewed and made some changes to make our project better.
+The functionalities I worked on where:
+1. Personalized recommendations
+2. Gift “meals”
+3. Collaboration in business
+4. Customizable menus and item descriptions
+5. Calorie counter
+6. Bussiness marketing
