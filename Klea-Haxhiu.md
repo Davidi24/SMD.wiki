@@ -12,3 +12,13 @@ I worked on the use case and activity diagram of the delivery personnel. The dia
 
 ### Week5-> Activity and State Diagram
 This week, I worked with activity and state diagrams and created diagrams for real-time tracking, menu and ordering, restaurant and customer authentication, and rating and reviews. Additionally, I used a state diagram to illustrate the customer experience. 
+
+### Week6-> Functional Requirements
+This week we had to work with the functional requirements ,which describe the specific behaviours, features, and operations that the software needs to provide to meet the needs of its users and stakeholders.
+I did the functional requirements for these functionalities
+1)Ratings and reviews: The app should allow customers to rate and review restaurants and delivery personnel, helping other users make informed decisions.
+2)Customer support: The app should offer customer support channels, such as chat, phone, or email, to address any issues or queries that customers may have.
+3)Loyalty programs: The app should offer loyalty programs and discounts to customers, encouraging repeat orders and building customer loyalty.
+4)Discount chances: the app should allow the user to search for places or dishes that have discounts in special days or menus. For example( First time using the app, special events such as “New Year”)
+5)Integration with social media: The app should allow customers to share their food orders on social media platforms, promoting the restaurant and the app.
+I tried to meet user needs, achieve project goals, and deliver value to stakeholders.
