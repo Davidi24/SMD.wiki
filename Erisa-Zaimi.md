@@ -15,6 +15,6 @@ In the ninth week my task was to complete a couple of activity and state diagram
 As about the state diagrams, I had to create one about Delivery Performance Tracking. This one is includes different states that a delivery person can be in depending on the number of orders they have completed. The states include "No Orders Completed", "1-10 Orders Completed", "11-50 Orders Completed", and "Over 50 Orders Completed". Each state has a corresponding attribute that indicates the number of orders completed. This diagram is helpful for tracking the performance of delivery persons and ensuring that they are meeting their targets.
 
 
-### Week 5 -> Functional Requirements
+### Week 6 -> Functional Requirements
  
-
+This week, I focused on defining functional requirements for our food delivery app. One of the key areas I worked on was the menu and ordering system, ensuring that the app displays menus from various restaurants and enables customers to easily browse dishes and place orders. Additionally, I delved into real-time tracking, ensuring that the app provides customers with up-to-date information on order status and delivery personnel, enhancing transparency and convenience. Another aspect I addressed was the transport menu, allowing users to choose their preferred mode of transportation, be it walking, motor-bike, or car, with prices adjusted accordingly. Lastly, I focused on delivery scheduling, implementing a feature that allows customers to schedule deliveries for specific dates and times, catering to larger orders or special events. These functional requirements aim to enhance the overall user experience and streamline the food delivery process.
