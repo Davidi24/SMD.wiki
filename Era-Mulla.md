@@ -35,7 +35,7 @@ I made the activity diagrams that correspond to :
 
 ### Week 6 -> Functionality Requirements
 
-For this week we continued to be divided in groups of two and work on functionality requirements. We had done this on previous weeks, but this week we reviewed and made some changes to make our project better.
+For this week we continued to be divided in groups of two and work on functionality requirements. We had done this on previous weeks, but this week we reviewed and made some changes(such as adding priorities) to make our project better. 
 The functionalities I worked on where:
 1. Personalized recommendations
 2. Gift “meals”
