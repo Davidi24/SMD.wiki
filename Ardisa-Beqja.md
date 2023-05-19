@@ -47,7 +47,7 @@ These activity diagrams provide a visual representation of the respective proces
 
 This week, I have  completed the requirement table as part of our collaborative effort with ERA. Together, we worked on developing functionalities 11 to 21, carefully assigning priority levels to each functionality through comments (1 denoting the highest priority, 2 denoting an important priority, and 3 denoting a relatively lower priority). Our focused dedication was directed towards the requirements table, covering sections 46 to 72.
 
-### Week_7 -> Sequence Diagrams  & useCase tables
+### Week_7 -> Sequence Diagrams  & Use Cases Extended
 This week, my task was to create a set of sequence diagrams for various authentication and ordering processes. The sequence diagrams outline the step-by-step interactions between different participants, such as users, restaurant owners/managers, delivery persons, administrators, and the system
 
 * The sequence diagrams provided illustrate various authentication and ordering processes within a system. These diagrams highlight the interactions between different participants such as users, restaurant owners/managers, delivery persons, administrators, and the system itself. 
