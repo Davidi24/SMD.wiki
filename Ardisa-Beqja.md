@@ -46,3 +46,32 @@ These activity diagrams provide a visual representation of the respective proces
 ### Week_6 -> Requirments
 
 This week, I have  completed the requirement table as part of our collaborative effort with ERA. Together, we worked on developing functionalities 11 to 21, carefully assigning priority levels to each functionality through comments (1 denoting the highest priority, 2 denoting an important priority, and 3 denoting a relatively lower priority). Our focused dedication was directed towards the requirements table, covering sections 46 to 72.
+
+### Week_7 -> Sequence Diagrams  & useCase tables
+This week, my task was to create a set of sequence diagrams for various authentication and ordering processes. The sequence diagrams outline the step-by-step interactions between different participants, such as users, restaurant owners/managers, delivery persons, administrators, and the system
+
+Sequence Diagram for Customer Authentication:
+
+In the customer authentication sequence diagram, the user starts by entering their login information, consisting of a username and password.
+The system then verifies the provided credentials and checks their validity. If the credentials are valid, the system grants access to the user and redirects them to the home page.
+However, if the credentials are invalid, the system displays an error message indicating the invalid credentials, and the authentication process concludes.
+Sequence Diagram for Restaurant Authentication:
+
+The sequence diagram for restaurant authentication involves the restaurant owner/manager entering their login information, including a username and password.
+The system verifies the credentials provided by the restaurant owner/manager and checks if they are valid.
+If the credentials are valid, the system grants access to the restaurant owner/manager and redirects them to the restaurant management interface. In case of invalid credentials, an error message indicating the invalidity is displayed, and the sequence ends.
+Sequence Diagram for Delivery Person Authentication:
+
+The delivery person authentication sequence diagram illustrates the steps of the authentication process for a delivery person.
+The delivery person enters their login information, comprising a username and password.
+The system then verifies the credentials provided by the delivery person and checks their validity. If the credentials are valid, access is granted to the delivery person, who is then redirected to the delivery management interface. In case of invalid credentials, an error message is displayed, indicating the invalidity of the credentials.
+Sequence Diagram for Administrator Authentication:
+
+The sequence diagram for administrator authentication begins with the administrator entering their login information, which includes a username and password.
+The system verifies the provided credentials and checks if they are valid.
+If the credentials are valid, the system grants access to the administrator and redirects them to the admin dashboard. However, if the credentials are invalid, an error message indicating the invalid credentials is displayed, and the sequence concludes.
+Sequence Diagram for Menu and Ordering System:
+
+The sequence diagram showcases the interactions in a menu and ordering system, starting with the customer browsing available restaurants.
+The customer selects a specific restaurant, and the system retrieves the menu of the selected restaurant.
+The customer views the menu, selects items, adds them to the cart, proceeds to checkout, makes a payment, and the system verifies the payment and processes the order. Finally, the system sends an order confirmation to the customer, and the sequence ends.
