@@ -71,7 +71,8 @@ The stakeholder's interest is to empower restaurants to expand their customer ba
 
 Admin has access to create, add, update, and delete menu items, ensuring accurate representation of available food options.
 The stakeholder's interest is to enable customers to make informed choices and facilitate efficient order management for restaurants.
-Use Case (UC_ADM) - Manage orders placed through the app:
+
+* Use Case (UC_ADM) - Manage orders placed through the app:
 
 Admin can view order details, manage payments, handle cancellations, and refunds.
 The stakeholder's interest is to ensure efficient order processing, accurate tracking, and timely delivery, resulting in customer satisfaction and positive reviews.
