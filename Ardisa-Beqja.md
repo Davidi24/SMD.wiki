@@ -52,12 +52,6 @@ This week, I have  completed the requirement table as part of our collaborative 
 
 This week, my task was to create a set of sequence diagrams for various authentication and ordering processes. The sequence diagrams outline the step-by-step interactions between different participants, such as users, restaurant owners/managers, delivery persons, administrators, and the system
 
- -The sequence diagrams provided illustrate various authentication and ordering processes within a system. These diagrams highlight the interactions between different participants such as users, restaurant owners/managers, delivery persons, administrators, and the system itself. 
-
- -Each sequence follows a similar flow where participants enter their login credentials, the system verifies and checks the validity of the credentials, grants access if valid, and redirects them to the appropriate interface. 
-
- -In case of invalid credentials, an error message is displayed. Additionally, the menu and ordering system sequence diagram showcases the customer's journey of browsing restaurants, selecting items, making payment, and receiving an order confirmation.
-
 2. -----------Use Cases Extended-----------
 
 I have also created 4 use case tables regarding  the Admin,Manage food delivery system,Manage restaurants on the app,Manage Menu items and Manage orders that have been placed through the app.
