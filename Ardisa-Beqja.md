@@ -47,35 +47,27 @@ These activity diagrams provide a visual representation of the respective proces
 
 This week, I have  completed the requirement table as part of our collaborative effort with ERA. Together, we worked on developing functionalities 11 to 21, carefully assigning priority levels to each functionality through comments (1 denoting the highest priority, 2 denoting an important priority, and 3 denoting a relatively lower priority). Our focused dedication was directed towards the requirements table, covering sections 46 to 72.
 
-### Week_7 -> Sequence Diagrams  & Use Cases Extended
+### Week_7 -> Sequence Diagrams  & Use Cases Extended && Class&& Communication Diagram
+ ---------- SEQUENCE DIAGRAMS----------
 This week, my task was to create a set of sequence diagrams for various authentication and ordering processes. The sequence diagrams outline the step-by-step interactions between different participants, such as users, restaurant owners/managers, delivery persons, administrators, and the system
 
 * The sequence diagrams provided illustrate various authentication and ordering processes within a system. These diagrams highlight the interactions between different participants such as users, restaurant owners/managers, delivery persons, administrators, and the system itself. 
 * Each sequence follows a similar flow where participants enter their login credentials, the system verifies and checks the validity of the credentials, grants access if valid, and redirects them to the appropriate interface. 
 * In case of invalid credentials, an error message is displayed. Additionally, the menu and ordering system sequence diagram showcases the customer's journey of browsing restaurants, selecting items, making payment, and receiving an order confirmation.
 
+-----------Use Cases Extended-----------
 I have also created 4 use case tables regarding  the Admin,Manage food delivery system,Manage restaurants on the app,Manage Menu items and Manage orders that have been placed through the app.
 
+-----------Communication Diagrams---------
+I have created a communication diagram for the User Registration and Restaurant Search and Selection processes. The diagram shows how the user provides personal details for registration, which are verified and used to create a user account. After successful registration, a confirmation email or notification is sent. In the restaurant search process, the user enters search criteria, and the system retrieves relevant restaurants based on the criteria. The user can then select a restaurant from the options displayed. The diagram illustrates the interactions between the user and the system components involved in these processes.
 
-* Use Case (UC_ADM) - Manage food delivery system:
+-----------Class Diagrams--------------
+I created two class diagrams: Notification Class Diagram for system notifications and Reservation Class Diagram for restaurant reservations. The Notification Class Diagram represents entities for notification types, recipients, and delivery methods, allowing for generating and sending notifications. The Reservation Class Diagram includes entities for reservation details, table availability, and confirmation, enabling handling reservation requests. These diagrams provide a visual representation of the system structures and functionalities.
 
-The admin aims to ensure efficient and timely delivery, maintaining food quality and customer satisfaction.
-The success guarantee is consistent, accurate delivery that ensures customer satisfaction and loyalty.
 
-* Use Case (UC_ADM) - Manage restaurants on the app:
 
-Admin has access to create, add, update, and delete restaurants on the platform.
-The stakeholder's interest is to empower restaurants to expand their customer base and enhance their online presence.
 
-* Use Case (UC_ADM) - Manage Menu items:
 
-Admin has access to create, add, update, and delete menu items, ensuring accurate representation of available food options.
-The stakeholder's interest is to enable customers to make informed choices and facilitate efficient order management for restaurants.
-
-* Use Case (UC_ADM) - Manage orders placed through the app:
-
-Admin can view order details, manage payments, handle cancellations, and refunds.
-The stakeholder's interest is to ensure efficient order processing, accurate tracking, and timely delivery, resulting in customer satisfaction and positive reviews.
 
 
 
