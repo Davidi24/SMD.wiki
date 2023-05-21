@@ -48,22 +48,23 @@ These activity diagrams provide a visual representation of the respective proces
 This week, I have  completed the requirement table as part of our collaborative effort with ERA. Together, we worked on developing functionalities 11 to 21, carefully assigning priority levels to each functionality through comments (1 denoting the highest priority, 2 denoting an important priority, and 3 denoting a relatively lower priority). Our focused dedication was directed towards the requirements table, covering sections 46 to 72.
 
 ### Week_7 -> Sequence/ Class / Communication Diagram && Use Cases Extended 
- ---------- SEQUENCE DIAGRAMS----------
+1.  ---------- SEQUENCE DIAGRAMS----------
+
 This week, my task was to create a set of sequence diagrams for various authentication and ordering processes. The sequence diagrams outline the step-by-step interactions between different participants, such as users, restaurant owners/managers, delivery persons, administrators, and the system
 
-* The sequence diagrams provided illustrate various authentication and ordering processes within a system. These diagrams highlight the interactions between different participants such as users, restaurant owners/managers, delivery persons, administrators, and the system itself. 
-* Each sequence follows a similar flow where participants enter their login credentials, the system verifies and checks the validity of the credentials, grants access if valid, and redirects them to the appropriate interface. 
-* In case of invalid credentials, an error message is displayed. Additionally, the menu and ordering system sequence diagram showcases the customer's journey of browsing restaurants, selecting items, making payment, and receiving an order confirmation.
+ -The sequence diagrams provided illustrate various authentication and ordering processes within a system. These diagrams highlight the interactions between different participants such as users, restaurant owners/managers, delivery persons, administrators, and the system itself. 
+ -Each sequence follows a similar flow where participants enter their login credentials, the system verifies and checks the validity of the credentials, grants access if valid, and redirects them to the appropriate interface. 
+ In case of invalid credentials, an error message is displayed. Additionally, the menu and ordering system sequence diagram showcases the customer's journey of browsing restaurants, selecting items, making payment, and receiving an order confirmation.
 
------------Use Cases Extended-----------
+2. -----------Use Cases Extended-----------
 
 I have also created 4 use case tables regarding  the Admin,Manage food delivery system,Manage restaurants on the app,Manage Menu items and Manage orders that have been placed through the app.
 
------------Communication Diagrams---------
+3. -----------Communication Diagrams---------
 
 I have created a communication diagram for the User Registration and Restaurant Search and Selection processes. The diagram shows how the user provides personal details for registration, which are verified and used to create a user account. After successful registration, a confirmation email or notification is sent. In the restaurant search process, the user enters search criteria, and the system retrieves relevant restaurants based on the criteria. The user can then select a restaurant from the options displayed. The diagram illustrates the interactions between the user and the system components involved in these processes.
 
------------Class Diagrams--------------
+4. -----------Class Diagrams--------------
 
 I created two class diagrams: Notification Class Diagram for system notifications and Reservation Class Diagram for restaurant reservations. The Notification Class Diagram represents entities for notification types, recipients, and delivery methods, allowing for generating and sending notifications. The Reservation Class Diagram includes entities for reservation details, table availability, and confirmation, enabling handling reservation requests. These diagrams provide a visual representation of the system structures and functionalities.
 
