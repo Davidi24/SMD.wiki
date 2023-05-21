@@ -8,8 +8,12 @@ This week, our leader gave us tasks about completing the needed diagrams. My job
 
 ### Week 5 -> Activity & State Diagrams
 
-This week my task was to build five activity diagrams consisting in applying for the lucky bill, group orders and splitting the bill, integration of the system with smart devices, restaurant management, and automatic order assignment. These activity diagrams had a few steps to be completed, and some of them needed to be part of two systems at the same time. Another task was to create a state diagram of the notification system from the moment of getting the order and delivering it to the client. This job was made by me and David, and we thought about splitting it in two so it can be cleaner and more understandable for the users.
+This week my task was to build five activity diagrams consisting of applying for the lucky bill, group orders and splitting the bill, system integration with smart devices, restaurant management, and automatic order assignment. These activity diagrams had a few steps to be completed, and some of them needed to be part of two systems at the same time. Another task was to create a state diagram of the notification system from the moment of getting the order and delivering it to the client. This job was made by me and David, and we thought about splitting it in two so it can be cleaner and more understandable for the users.
 
 ### Week 6 -> Requirements
 
-This week's task was to finish the requirement table since I and David had to make the 10 last functionalities of the system into requirements which are from: "The app shall allow users to reserve a table at any date or hour." to "The app should allow the administrator to manage the delivery personnel, ensuring that they are properly trained and equipped to deliver orders on time."  We only had to add the priority since the table was already built in the second week.
+This week's task was to finish the requirement table since I and David had to make the 10 last functionalities of the system into requirements which are from: "The app shall allow users to reserve a table at any date or hour." to "The app should allow the administrator to manage the delivery personnel, ensuring that they are properly trained and equipped to deliver orders on time."  We only had to add the priority since the table was built in the second week.
+
+### Week 7 -> Sequence & Class & Communication Diagram
+
+This week our leader, David, gave us tasks on these diagrams. I made five sequence diagrams: "Group Order", "Lucky Bill", "Integration with smart devices", "Restaurant Management", and "Automatic Order Assignment". As a class diagram me and David made one together, which was called "Users". And I also made one communication diagram about "Restaurant Order Management". 
