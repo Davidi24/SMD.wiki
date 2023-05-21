@@ -43,3 +43,17 @@ The functionalities I worked on where:
 4. Customizable menus and item descriptions
 5. Calorie counter
 6. Bussiness marketing
+
+
+### Week 7 -> Sequence, Class and Communication Diagrams.
+
+In this week our tasks were to create sequence, class and communication diagrams. Our group leader divided the work and told us what to work on.
+I worked on these corresponding diagrams:
+1: Real-Time tracking (sequence)
+2: Transport Menu (sequence)
+3: Delivering Scheduling (sequence)
+4: Convenient and Secure Payment Options (sequence)
+5: Collaboration in Business (sequence)
+6: Discount Class Diagram
+7: Geolocation Class Diagram
+8: Customer Support Communication Diagram
