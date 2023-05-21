@@ -15,11 +15,17 @@ This week, I worked with activity and state diagrams and created diagrams for re
 
 ### Week6-> Functional Requirements
 During this week, our focus was on defining the functional requirements for our app. These requirements outline the specific behaviors, features, and operations necessary to fulfill the needs of our users and stakeholders. I have identified the following key functionalities:
+
 1)Ratings and reviews: The app should allow customers to rate and review restaurants and delivery personnel, helping other users make informed decisions.
+
 2)Customer support: The app should offer customer support channels, such as chat, phone, or email, to address any issues or queries that customers may have.
+
 3)Loyalty programs: The app should offer loyalty programs and discounts to customers, encouraging repeat orders and building customer loyalty.
+
 4)Discount chances: the app should allow the user to search for places or dishes that have discounts in special days or menus. For example( First time using the app, special events such as “New Year”)
+
 5)Integration with social media: The app should allow customers to share their food orders on social media platforms, promoting the restaurant and the app.
+
 The functional requirements for these functionalities are at the first part of the documentation.
 By prioritizing these functionalities, we aim to deliver an app that caters to user needs, achieves our project goals, and provides substantial value to all stakeholders involved.
 
