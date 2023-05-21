@@ -22,3 +22,21 @@ During this week, our focus was on defining the functional requirements for our 
 5)Integration with social media: The app should allow customers to share their food orders on social media platforms, promoting the restaurant and the app.
 The functional requirements for these functionalities are at the first part of the documentation.
 By prioritizing these functionalities, we aim to deliver an app that caters to user needs, achieves our project goals, and provides substantial value to all stakeholders involved.
+
+
+### Week7-> Sequence ,Class and Communication Diagram
+During the 7th week of our project, I focused on creating three types of diagrams: sequence diagrams, class diagrams, and a communication diagram. These diagrams helped to illustrate the behaviour, structure, and communication flow within our system.
+
+In the "Order History" sequence diagram, I depicted the interaction between the user and the system for accessing order history, reordering favourite dishes, making payments, and receiving order confirmations. This diagram provides a clear visualization of the steps involved and the communication between the user and the system.
+
+The "Multiple Language Support" sequence diagram demonstrates the system's ability to handle language selection and how it interacts with the chosen language. It shows the process of generating the system in the selected language and illustrates how the user's language preference is communicated and implemented.
+
+For the "Personalized Recommendations" sequence diagram, I focused on how the system memorizes the user's selections and generates recommendations based on their preferences. This diagram showcases the flow of information and actions involved in providing personalized recommendations to the user.
+
+In the "Gift Meal" sequence diagram, I highlighted the possibility for customers to make multiple choices in different places. This diagram demonstrates the interactions and messages exchanged between the user, the app, and other entities involved in the gift meal process.
+
+Additionally, I worked on class diagrams, specifically focusing on the loyalty and order classes. By connecting these classes, I aimed to provide a clear visualization of the actions and relationships between them. This diagram helps stakeholders understand the steps involved, the entities and their relationships, and the sequence of actions within the process.
+
+Finally, I created a communication diagram called "Ordering Process." This diagram showcases how the user, app, restaurant, delivery service, and payment gateway interact and exchange messages during the ordering process. It illustrates the flow of messages and interactions between these participants and how they communicate collectively.
+
+By following these diagramming techniques, I aimed to improve the understanding and communication of our system's behaviour, structure, and processes to stakeholders and team members.
