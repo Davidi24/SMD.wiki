@@ -15,3 +15,8 @@ This week I had to work with state and activity diagrams. We decided to do 30 ac
 This week's assignment involved completing the requirement table, where Greisi and I were tasked with transforming the final 10 functionalities of the system into requirements. These functionalities range from "The app shall enable users to book a table on any desired date and time" to "The app should provide the administrator with the ability to oversee delivery staff, ensuring their timely order deliveries through proper training and equipment." While the table structure was already established during the second week, we needed to incorporate the priority for each requirement.
 
 
+
+### Week_7 -> Class, Sequence and Communication diagrams. 
+I had to create five sequence diagrams: 'Business Marketing', 'Calorie Counting', 'Customizable Menus and Items', 'Reservation', and 'Searching Filter'. Additionally, Greisi and I worked on a class diagram for users. Furthermore, I also created a communication diagram called 'Customer Order Placement'."
+
+
