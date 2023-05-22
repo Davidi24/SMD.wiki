@@ -41,6 +41,8 @@ For the "Personalized Recommendations" sequence diagram, I focused on how the sy
 
 In the "Gift Meal" sequence diagram, I highlighted the possibility for customers to make multiple choices in different places. This diagram demonstrates the interactions and messages exchanged between the user, the app, and other entities involved in the gift meal process.
 
+In the "Rating and Reviews" sequence diagram ,I focused on the multiple selection choice that the user has and the system interaction about that choice. It shows the feedback and what we can improve.
+
 Additionally, I worked on class diagrams, specifically focusing on the loyalty and order classes. By connecting these classes, I aimed to provide a clear visualization of the actions and relationships between them. This diagram helps stakeholders understand the steps involved, the entities and their relationships, and the sequence of actions within the process.
 
 Finally, I created a communication diagram called "Ordering Process." This diagram showcases how the user, app, restaurant, delivery service, and payment gateway interact and exchange messages during the ordering process. It illustrates the flow of messages and interactions between these participants and how they communicate collectively.
