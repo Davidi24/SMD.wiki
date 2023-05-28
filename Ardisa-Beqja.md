@@ -49,15 +49,19 @@ This week, I have  completed the requirement table as part of our collaborative 
 
 ### Week_7 -> Sequence/ Class / Communication Diagram && Use Cases Extended 
 ---------- SEQUENCE DIAGRAMS----------
+
 This week, my task was to create a set of sequence diagrams for various authentication and ordering processes. The sequence diagrams outline the step-by-step interactions between different participants, such as users, restaurant owners/managers, delivery persons, administrators, and the system
 
 -----------Use Cases Extended-----------
+
 I have also created 4 use case tables regarding the Admin,Manage food delivery system,Manage restaurants on the app,Manage Menu items and Manage orders that have been placed through the app.
 
 -----------Communication Diagrams---------
+
 I have created a communication diagram for the User Registration and Restaurant Search and Selection processes. The diagram shows how the user provides personal details for registration, which are verified and used to create a user account. After successful registration, a confirmation email or notification is sent. In the restaurant search process, the user enters search criteria, and the system retrieves relevant restaurants based on the criteria. The user can then select a restaurant from the options displayed. The diagram illustrates the interactions between the user and the system components involved in these processes.
 
 -----------Class Diagrams--------------
+
 I created two class diagrams: Notification Class Diagram for system notifications and Reservation Class Diagram for restaurant reservations. The Notification Class Diagram represents entities for notification types, recipients, and delivery methods, allowing for generating and sending notifications. The Reservation Class Diagram includes entities for reservation details, table availability, and confirmation, enabling handling reservation requests. These diagrams provide a visual representation of the system structures and functionalities. summarize this one
 
 ### WEEK_8->Requirements
