@@ -57,3 +57,9 @@ I worked on these corresponding diagrams:
 6: Discount Class Diagram
 7: Geolocation Class Diagram
 8: Customer Support Communication Diagram
+
+
+### Week 8 -> Requirements
+
+This week our task was to complete the third part of project which belongs to requirements. David, the leader gave us what requirements to work on and to add to the documentation of the project.
+Mine were : Performance requirements and responsiveness.
