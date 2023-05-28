@@ -29,3 +29,15 @@ Additionally, I worked on a collaboration diagram specifically focused on Delive
 
 ### Week 8 -> Requirements
 
+This week, my work primarily focused on defining non-functional requirements for the food delivery service project. As part of the Product Requirements, I delved into the user interface requirements, usability, and efficiency aspects of the system.
+
+For the user interface requirements, I carefully designed and grouped the interfaces based on the user roles. The Customer Interface offers a seamless and intuitive platform for customers to browse restaurants, view menus, place orders, and track their order status in real-time. Multiple secure payment options enhance convenience during checkout, while the ability to provide ratings and reviews contributes to the overall user experience.
+
+In terms of usability, I emphasized the importance of an intuitive and user-friendly interface that allows customers to navigate effortlessly through the system. I incorporated features such as search functionality, filtering options, and a streamlined checkout process to enhance the overall usability and make it easy for customers to find desired restaurants, dishes, and complete their orders quickly.
+
+Efficiency was another crucial aspect I focused on. I ensured that the system processes orders swiftly, minimizes load times, and optimally utilizes resources to handle a high volume of concurrent user requests. The checkout process was streamlined to reduce any unnecessary steps, and performance monitoring and optimization mechanisms were implemented to continuously enhance system performance.
+
+By addressing these non-functional requirements, the food delivery service aims to provide a seamless and efficient user experience. The user interface requirements, usability enhancements, and efficiency measures contribute to a user-friendly and high-performing system that meets the needs and expectations of customers.
+
+Throughout the week, I dedicated my efforts to thoroughly defining these requirements and ensuring they align with the goals of the project.
+
