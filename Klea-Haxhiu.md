@@ -50,7 +50,7 @@ Finally, I created a communication diagram called "Ordering Process." This diagr
 By following these diagramming techniques, I aimed to improve the understanding and communication of our system's behaviour, structure, and processes to stakeholders and team members.
 
 
-### Week8-> Requirements
+### Week_8-> Requirements
 During Week 8, I focused on three specific areas: accounting requirements, security requirements, and domain requirements.
 
 I focused on accounting requirements for our food delivery system. I analyzed and documented the specific needs, including tracking transactions, communicating fees and payments, and maintaining meticulous transaction records. I prioritized an intuitive user interface, secure payment options, and robust financial reporting. My work aimed to enhance efficiency, ensure customer satisfaction, and meet industry compliance standards.
