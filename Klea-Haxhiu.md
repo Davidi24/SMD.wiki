@@ -48,3 +48,13 @@ Additionally, I worked on class diagrams, specifically focusing on the loyalty a
 Finally, I created a communication diagram called "Ordering Process." This diagram showcases how the user, app, restaurant, delivery service, and payment gateway interact and exchange messages during the ordering process. It illustrates the flow of messages and interactions between these participants and how they communicate collectively.
 
 By following these diagramming techniques, I aimed to improve the understanding and communication of our system's behaviour, structure, and processes to stakeholders and team members.
+
+
+### Week8-> Requirements
+During Week 8, I focused on three specific areas: accounting requirements, security requirements, and domain requirements.
+
+I focused on accounting requirements for our food delivery system. I analyzed and documented the specific needs, including tracking transactions, communicating fees and payments, and maintaining meticulous transaction records. I prioritized an intuitive user interface, secure payment options, and robust financial reporting. My work aimed to enhance efficiency, ensure customer satisfaction, and meet industry compliance standards.
+
+In terms of security, I prioritized protecting user privacy and confidentiality. I implemented measures such as data security protocols, secure payment options, access control, data tracking, and auditing. My goal was to provide a secure and trustworthy environment for our customers.
+
+In addition to accounting and security, I also focused on documenting the domain requirements for our food delivery app. My goal was to enhance convenience, functionality, and user satisfaction within the food delivery industry. I considered various features such as browsing a wide selection of restaurants and menus, user account registration, stable internet connection, seamless order placement with customization options, multiple payment options, real-time order tracking, multiple delivery addresses, rating and review functionality, promotional offers and discounts, and customer support services.
