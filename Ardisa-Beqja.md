@@ -54,7 +54,9 @@ Furthermore, I designed communication diagrams to illustrate the User Registrati
 
 ### WEEK_8->Requirements
 
-I have developed comprehensive regulatory, ethical, and legislative requirements for the food delivery service. These requirements ensure that the system operates within legal boundaries, adheres to ethical principles, and meets the necessary standards for user privacy, data protection, consumer rights, and environmental sustainability. The regulatory framework includes measures to protect user data, secure transactions, and maintain the integrity of the system. Ethical requirements focus on the responsible handling of user information and prohibit the sale or exchange of personally identifiable data. Legislative requirements encompass laws and regulations related to food safety, consumer protection, fair employment practices, and compliance with health and safety standards. By implementing these requirements, the food delivery service can provide a convenient, reliable, and ethical platform that safeguards user interests and meets the needs of both customers and restaurant owners/managers.
+I have developed comprehensive regulatory, ethical, and legislative requirements for the food delivery service. These requirements ensure that the system operates within legal boundaries, adheres to ethical principles, and meets the necessary standards for user privacy, data protection, consumer rights, and environmental sustainability.
+ 
+The regulatory framework includes measures to protect user data, secure transactions, and maintain the integrity of the system. Ethical requirements focus on the responsible handling of user information and prohibit the sale or exchange of personally identifiable data. Legislative requirements encompass laws and regulations related to food safety, consumer protection, fair employment practices, and compliance with health and safety standards. By implementing these requirements, the food delivery service can provide a convenient, reliable, and ethical platform that safeguards user interests and meets the needs of both customers and restaurant owners/managers.
 
 
 
