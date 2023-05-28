@@ -43,7 +43,7 @@ Overall, the Order Processing State Diagram provides a clear and concise overvie
 5. Lastly, the fifth activity diagram illustrates the product return process. It depicts the sequence of activities involved in handling product returns, starting from receiving the return request, verifying the eligibility, issuing a return authorization, processing the return shipment, and initiating the refund.
 
 These activity diagrams provide a visual representation of the respective processes, allowing for better understanding and analysis of the activities involved in each scenario.
-### Week_6 -> Requirments
+### Week_6 -> Requirments I
 
 This week, I have  completed the requirement table as part of our collaborative effort with ERA. Together, we worked on developing functionalities 11 to 21, carefully assigning priority levels to each functionality through comments (1 denoting the highest priority, 2 denoting an important priority, and 3 denoting a relatively lower priority). Our focused dedication was directed towards the requirements table, covering sections 46 to 72.
 
@@ -64,7 +64,7 @@ I have created a communication diagram for the User Registration and Restaurant 
 
 I created two class diagrams: Notification Class Diagram for system notifications and Reservation Class Diagram for restaurant reservations. The Notification Class Diagram represents entities for notification types, recipients, and delivery methods, allowing for generating and sending notifications. The Reservation Class Diagram includes entities for reservation details, table availability, and confirmation, enabling handling reservation requests. These diagrams provide a visual representation of the system structures and functionalities. summarize this one
 
-### WEEK_8->Requirements
+### WEEK_8->Requirements II
 
 I have developed comprehensive regulatory, ethical, and legislative requirements for the food delivery service. These requirements ensure that the system operates within legal boundaries, adheres to ethical principles, and meets the necessary standards for user privacy, data protection, consumer rights, and environmental sustainability.
  
