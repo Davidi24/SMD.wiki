@@ -19,4 +19,7 @@ This week's assignment involved completing the requirement table, where Greisi a
 ### Week_7 -> Class, Sequence and Communication diagrams. 
 I had to create five sequence diagrams: 'Business Marketing', 'Calorie Counting', 'Customizable Menus and Items', 'Reservation', and 'Searching Filter'. Additionally, Greisi and I worked on a class diagram for users. Furthermore, I also created a communication diagram called 'Customer Order Placement'."
 
+### Week_8 -> Requirements
+This week, I dedicated time to improving my diagrams, specifically the sequence and class diagrams. I wanted to ensure they accurately represented the system's structure and behavior. Additionally, I focused on enhancing the dependability and security of the system.
+
 
