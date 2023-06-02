@@ -41,3 +41,29 @@ By addressing these non-functional requirements, the food delivery service aims 
 
 Throughout the week, I dedicated my efforts to thoroughly defining these requirements and ensuring they align with the goals of the project.
 
+### Week 9 -> Entity Relationship Diagram
+
+During this week, I focused on developing the Entity Relationship Diagram (ERD) for our food delivery service project. The ERD serves as a visual representation of the relationships between different entities in our system. It provides a comprehensive overview of how data is structured and related within our application.
+
+To create the ERD, I identified and defined various entities that play key roles in our food delivery service. These entities include: 
+1. Restaurant
+2. Menu
+3. Order
+4. Customer
+5. Delivery Person
+6. Payment
+7. Rating and Review
+8. Food Item
+9. Category
+
+These entities represent the main components and entities involved in the food delivery service, encompassing restaurants, menus, orders, customers, delivery personnel, payments, ratings, reviews, food items, and categories. Each entity has been carefully designed to capture the relevant attributes and characteristics associated with it.
+
+I then established the relationships between these entities to establish the connections and dependencies within the system. These relationships include associations such as Restaurant-Menu, Restaurant-Category, Customer-Order, Customer-Rating and Review, and many more. These connections allow us to navigate and query the data efficiently, providing a seamless user experience.
+
+By creating the ERD, we now have a solid foundation for understanding the data model of our food delivery service. It provides a clear representation of how different entities interact and how data flows between them. This diagram will be instrumental in guiding the development process, ensuring that our system accurately captures and manages the necessary information.
+
+Overall, the creation of the Entity Relationship Diagram was a significant milestone in our project this week. It brings us one step closer to developing a robust and efficient food delivery service, providing value to our customers and streamlining the delivery process.
+
+Despite the ER diagram I also focused on refining the sequence diagrams for the food delivery service and ensuring they adhered to the proper standards and regulations. I carefully reviewed the existing sequence diagrams, identified areas that required improvement, and made the necessary adjustments.
+
+I paid close attention to the sequence of interactions between different system components and entities, ensuring that the flow of events accurately represented the intended functionality of the system. I clarified any ambiguous steps and ensured that the diagrams provided a clear and concise representation of the system's behavior.
