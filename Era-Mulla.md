@@ -63,3 +63,15 @@ I worked on these corresponding diagrams:
 
 This week our task was to complete the third part of project which belongs to requirements. David, the leader gave us what requirements to work on and to add to the documentation of the project.
 Mine were : Performance requirements and responsiveness.
+
+
+### Week 9 -> BPMN Diagrams
+
+This week we were told to redesign sequence diagrams and correct our mistakes. My diagrams were:
+1. Convenient and Secure Payment Options
+2. Real Time Tracking
+3. Collaboration in Business
+4. Delivering Scheduling
+5. Transport Menu
+
+Also another task assigned was to create the BPMN diagrams. I worked on Loyalty Points BPMN and Rating and Reviews BMPN.
