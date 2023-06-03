@@ -23,6 +23,6 @@ This week our leader, David, gave us tasks on these diagrams. I made five sequen
 This week I had the task of completing three parts of the third section. I completed: Environmental requirements, Operational requirements, and Development requirements. I also made some changes in the sequence diagrams, to be more specific I modified the system which interacted with the actors.
 
 
-### Week 9 -> BPMN Diagrams
+### Week 9 -> BPMN Diagrams & Design Patterns
 
-This week I had the task of building two BPMN diagrams. One of them was about the "Place Order Process", and the other one was about the "Delivery Management Process". I also had to make the final changes to the sequence diagrams and I ended up by rebuilding: "Lucky Bill", "Restaurant Management", "Group Order", and "Automatic Order Assignment".
+This week I had the task of building two BPMN diagrams. One of them was about the "Place Order Process", and the other one was about the "Delivery Management Process".The other task was to build design patterns, my design pattern was about strategic Patern. I also had to make the final changes to the sequence diagrams and I ended up by rebuilding: "Lucky Bill", "Restaurant Management", "Group Order", and "Automatic Order Assignment".
