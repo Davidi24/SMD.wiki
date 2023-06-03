@@ -60,7 +60,7 @@ In terms of security, I prioritized protecting user privacy and confidentiality.
 In addition to accounting and security, I also focused on documenting the domain requirements for our food delivery app. My goal was to enhance convenience, functionality, and user satisfaction within the food delivery industry. I considered various features such as browsing a wide selection of restaurants and menus, user account registration, stable internet connection, seamless order placement with customization options, multiple payment options, real-time order tracking, multiple delivery addresses, rating and review functionality, promotional offers and discounts, and customer support services.
 
 
-### Week_9 -> DFD diagram
+### Week_9 -> DFD diagram & Design Pattern
 
 On the last week of our project, I was responsible for working on the data flow diagram. I decided to create a 3-level system to clearly illustrate the flow of data within our project.
 
@@ -71,3 +71,5 @@ Moving on to Level 1, I delved deeper into the system, breaking it down into mor
 Finally, at Level 2, I zoomed in further to capture the granular details of the system. This level allowed me to specify the individual processes and data stores within each major process identified at Level 1. By including these sub-processes and associated data flows, I ensured a thorough representation of the system's inner workings.
 
  I paid careful attention to maintaining consistency, clarity, and logical flow. I used standardized symbols and labels to represent different entities, processes, data flows, and data stores. This ensured that anyone reviewing the diagram could easily interpret and understand the depicted system.
+
+As part of my work, I successfully implemented the State and Chain of Responsibility patterns in a software project. These patterns allowed for better organization, flexibility, and maintainability of the codebase.
