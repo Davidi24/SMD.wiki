@@ -22,4 +22,7 @@ I had to create five sequence diagrams: 'Business Marketing', 'Calorie Counting'
 ### Week_8 -> Requirements
 This week, I dedicated time to improving my diagrams, specifically the sequence and class diagrams. I wanted to ensure they accurately represented the system's structure and behavior. Additionally, I focused on enhancing the dependability and security of the system.
 
+### Week_9 -> ER diagram 
+This week, I had to make ER diagram. Together with Erisa we build it and put it in documentation. I also had to fixes sequence and class diagram. Then I did two design patterns Singleton and Mediator Pattern. After I finished all of them together with the group we fixed all the design of documentation.  
+
 
